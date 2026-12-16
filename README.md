@@ -22,4 +22,4 @@ Python · R · SQL · PostgreSQL · Django · FastAPI · Docker · JavaScript ·
 
 ## Contact
 
-[MC Trading Edge](https://mctradingedge.com)
+[LinkedIn](https://www.linkedin.com/in/mateo-chang) · [MC Trading Edge](https://mctradingedge.com)
