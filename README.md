@@ -3,6 +3,7 @@
 Data Science student (8th semester) at **Universidad del Norte**, Colombia. I build software that automates processes and improves them with data, and I only put a model to work when it beats the simple baseline.
 
 - 🏥 Doing my internship at **Infectólogos y Asociados**: vaccine purchasing and replenishment, inventory analytics, forecasting and a Django + PostgreSQL platform.
+- 🛠️ Founder of **your IdeA**: a studio where businesses get their website designed: websites, sales pages, online stores and automations (launching January 2027).
 - 📈 Founder of **[MC Trading Edge](https://mctradingedge.com)**: tools and content for intraday Forex traders.
 - 🤖 I use generative AI (Claude, Codex) every day to research, code and orchestrate multi-agent workflows, with human review.
 - 🌎 Spanish (native) · English (TOEFL certified)
